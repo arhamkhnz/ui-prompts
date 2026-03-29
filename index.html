@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northline CRM</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-stone-100 text-stone-900 antialiased">
+    <div class="grid min-h-screen grid-cols-1 border border-stone-200 bg-stone-50/95 shadow-[0_18px_42px_rgba(28,25,23,0.035),0_2px_10px_rgba(28,25,23,0.03)] xl:grid-cols-[184px_minmax(0,1fr)]">
+      <aside class="flex flex-col gap-4 border-b border-stone-200 bg-stone-50 px-3 py-4 xl:border-b-0 xl:border-r">
+        <div class="flex items-center gap-2.5 px-2 py-2">
+          <div class="relative h-[22px] w-[22px] rounded-full bg-stone-700">
+            <span class="absolute left-1 top-1 h-3 w-1.5 rounded-full bg-white/80"></span>
+            <span class="absolute right-1 top-1 h-3 w-1.5 rounded-full bg-white/80"></span>
+          </div>
+          <div>
+            <h1 class="text-[15px] font-medium leading-none tracking-[-0.03em]">Northline CRM</h1>
+            <p class="mt-0.5 text-[11px] text-stone-400">workspace</p>
+          </div>
+        </div>
+
+        <div class="px-2 text-[10px] uppercase tracking-[0.14em] text-stone-400">Workspace</div>
+        <nav class="grid gap-1 text-[14px] text-stone-600">
+          <div class="rounded-[10px] border border-stone-200 bg-white px-2.5 py-2 font-medium text-stone-900">Dashboard</div>
+          <div class="rounded-[10px] px-2.5 py-2">Accounts</div>
+          <div class="rounded-[10px] px-2.5 py-2">Contacts</div>
+          <div class="rounded-[10px] px-2.5 py-2">Pipeline</div>
+          <div class="rounded-[10px] px-2.5 py-2">Renewals</div>
+          <div class="rounded-[10px] px-2.5 py-2">Tasks</div>
+        </nav>
+
+        <div class="px-2 pt-2 text-[10px] uppercase tracking-[0.14em] text-stone-400">Insight & control</div>
+        <nav class="grid gap-1 text-[14px] text-stone-600">
+          <div class="rounded-[10px] px-2.5 py-2">Forecast</div>
+          <div class="rounded-[10px] px-2.5 py-2">Reports</div>
+          <div class="rounded-[10px] px-2.5 py-2">Analytics</div>
+          <div class="rounded-[10px] px-2.5 py-2">Workflows</div>
+        </nav>
+
+        <div class="mt-auto rounded-xl border border-stone-200 bg-white p-3 shadow-[0_1px_2px_rgba(28,25,23,0.025),0_8px_20px_rgba(28,25,23,0.04)]">
+          <p class="text-[14px] font-medium text-stone-900">Friday review</p>
+          <p class="mt-1 text-[13px] leading-[1.45] text-stone-600">Nine open deals and six renewals still need a call, next step, or sponsor confirmation before commit lock.</p>
+          <button class="mt-3 h-9 w-full rounded-[10px] border border-sky-200 bg-sky-50 text-[14px] font-medium text-sky-800">Open risk queue</button>
+        </div>
+      </aside>
+
+      <main class="grid min-h-screen grid-rows-[54px_1fr]">
+        <div class="flex flex-col gap-3 border-b border-stone-200 bg-stone-50/90 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:py-0">
+          <div class="flex items-center gap-2.5 text-[13px] text-stone-400">
+            <span>Dashboard</span>
+            <span>/</span>
+            <span>Revenue overview</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button class="h-9 rounded-[10px] border border-stone-200 bg-white px-3 text-[14px] text-stone-600 shadow-sm">This quarter</button>
+            <button class="h-9 rounded-[10px] border border-stone-300 bg-white px-3 text-[14px] font-medium text-stone-800 shadow-sm">Export report</button>
+          </div>
+        </div>
+
+        <section class="grid grid-cols-1 gap-4 px-4 py-4 xl:grid-cols-[minmax(0,2.5fr)_minmax(0,9.5fr)]">
+          <aside class="rounded-xl border border-stone-200 bg-white shadow-[0_1px_2px_rgba(28,25,23,0.025),0_8px_20px_rgba(28,25,23,0.04)]">
+            <div class="border-b border-stone-200 px-4 py-4">
+              <h2 class="text-[15px] font-medium tracking-[-0.02em] text-stone-900">Revenue control</h2>
+              <p class="mt-1 text-[13px] leading-[1.5] text-stone-600">Saved review scopes and blocker queues used during the weekly forecast call.</p>
+            </div>
+
+            <div class="py-2">
+              <div class="px-4 pb-2 pt-1 text-[10px] uppercase tracking-[0.14em] text-stone-400">Views</div>
+              <div class="bg-stone-50 px-4 py-2.5 text-[14px] font-medium text-stone-900">Revenue overview</div>
+              <div class="border-t border-stone-200 px-4 py-2.5 text-[14px] text-stone-600">Commit risk</div>
+              <div class="border-t border-stone-200 px-4 py-2.5 text-[14px] text-stone-600">Renewals due this quarter</div>
+              <div class="border-t border-stone-200 px-4 py-2.5 text-[14px] text-stone-600">Expansion watch</div>
+            </div>
+
+            <div class="py-2">
+              <div class="px-4 pb-2 pt-1 text-[10px] uppercase tracking-[0.14em] text-stone-400">Coverage lenses</div>
+              <div class="flex items-start justify-between gap-3 px-4 py-2.5">
+                <span class="text-[14px] text-stone-700">Enterprise</span>
+                <span class="text-[12px] text-stone-400">3.4x target</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 border-t border-stone-200 px-4 py-2.5">
+                <span class="text-[14px] text-stone-700">Mid-market</span>
+                <span class="text-[12px] text-stone-400">2.1x target</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 border-t border-stone-200 px-4 py-2.5">
+                <span class="text-[14px] text-stone-700">Renewals</span>
+                <span class="text-[12px] text-stone-400">$410K at risk</span>
+              </div>
+            </div>
+
+            <div class="py-2">
+              <div class="px-4 pb-2 pt-1 text-[10px] uppercase tracking-[0.14em] text-stone-400">Queues</div>
+              <div class="flex items-start justify-between gap-3 px-4 py-2.5">
+                <span class="text-[14px] text-stone-700">No next step</span>
+                <span class="text-[12px] text-amber-700">9</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 border-t border-stone-200 px-4 py-2.5">
+                <span class="text-[14px] text-stone-700">Slip risk</span>
+                <span class="text-[12px] text-rose-700">7</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 border-t border-stone-200 px-4 py-2.5">
+                <span class="text-[14px] text-stone-700">Sponsor missing</span>
+                <span class="text-[12px] text-sky-700">5</span>
+              </div>
+            </div>
+          </aside>
+
+          <section class="grid content-start gap-4">
+            <div class="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
+              <div>
+                <div class="flex flex-wrap gap-2">
+                  <button class="h-8 rounded-[10px] border border-stone-200 bg-stone-50 px-3 text-[13px] font-medium text-stone-900">Overview</button>
+                  <button class="h-8 rounded-[10px] px-3 text-[13px] text-stone-500">Forecast</button>
+                  <button class="h-8 rounded-[10px] px-3 text-[13px] text-stone-500">Renewals</button>
+                  <button class="h-8 rounded-[10px] px-3 text-[13px] text-stone-500">Pipeline hygiene</button>
+                </div>
+                <h3 class="mt-4 text-[18px] font-medium tracking-[-0.025em] text-stone-900">Revenue overview</h3>
+                <p class="mt-1 max-w-[760px] text-[13px] leading-[1.45] text-stone-600">Review coverage by stage, pressure on the commit number, and the accounts that still need action before the weekly call closes.</p>
+              </div>
+            </div>
+
+            <section class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-[0_1px_2px_rgba(28,25,23,0.025),0_8px_20px_rgba(28,25,23,0.04)]">
+              <div class="grid grid-cols-2 gap-0 md:grid-cols-5">
+                <div class="border-b border-stone-200 px-4 py-4 md:border-b-0 md:border-r">
+                  <p class="text-[10px] uppercase tracking-[0.14em] text-stone-400">Open pipeline</p>
+                  <p class="mt-2 text-[22px] font-medium tracking-[-0.03em] text-stone-900">$4.82M</p>
+                  <p class="mt-1 text-[12px] text-stone-500">38 open opportunities</p>
+                </div>
+                <div class="border-b border-stone-200 px-4 py-4 md:border-b-0 md:border-r">
+                  <p class="text-[10px] uppercase tracking-[0.14em] text-stone-400">Commit forecast</p>
+                  <p class="mt-2 text-[22px] font-medium tracking-[-0.03em] text-stone-900">$1.34M</p>
+                  <p class="mt-1 text-[12px] text-stone-500">76% of quarterly target</p>
+                </div>
+                <div class="border-b border-stone-200 px-4 py-4 md:border-b-0 md:border-r">
+                  <p class="text-[10px] uppercase tracking-[0.14em] text-stone-400">Best case</p>
+                  <p class="mt-2 text-[22px] font-medium tracking-[-0.03em] text-stone-900">$2.08M</p>
+                  <p class="mt-1 text-[12px] text-stone-500">Above plan if late-stage holds</p>
+                </div>
+                <div class="border-b border-stone-200 px-4 py-4 md:border-b-0 md:border-r">
+                  <p class="text-[10px] uppercase tracking-[0.14em] text-stone-400">Closed won</p>
+                  <p class="mt-2 text-[22px] font-medium tracking-[-0.03em] text-stone-900">$1.14M</p>
+                  <p class="mt-1 text-[12px] text-stone-500">Quarter to date</p>
+                </div>
+                <div class="px-4 py-4">
+                  <p class="text-[10px] uppercase tracking-[0.14em] text-stone-400">Renewal ARR at risk</p>
+                  <p class="mt-2 text-[22px] font-medium tracking-[-0.03em] text-stone-900">$410K</p>
+                  <p class="mt-1 text-[12px] text-stone-500">6 renewals lack sponsor certainty</p>
+                </div>
+              </div>
+            </section>
+
+            <div class="grid items-start gap-4 xl:grid-cols-[minmax(0,1.85fr)_minmax(320px,0.95fr)]">
+              <section class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-[0_1px_2px_rgba(28,25,23,0.025),0_8px_20px_rgba(28,25,23,0.04)]">
+                <div class="border-b border-stone-200 px-4 py-4">
+                  <h4 class="text-[15px] font-medium tracking-[-0.02em] text-stone-900">Stage coverage</h4>
+                  <p class="mt-1 text-[13px] text-stone-600">How much healthy pipeline exists at each stage relative to required quarter-end coverage.</p>
+                </div>
+                <div class="grid gap-5 px-4 py-4">
+                  <div class="rounded-[10px] border border-stone-200 bg-stone-50/70 p-3">
+                    <div class="mb-3 flex flex-wrap items-center justify-between gap-2 text-[12px]">
+                      <span class="rounded-full border border-stone-200 bg-white px-2.5 py-1 text-stone-600">Quarter safety line at $1.2M weighted in late stages</span>
+                      <div class="flex items-center gap-4 whitespace-nowrap text-stone-500">
+                        <div class="flex items-center gap-2">
+                          <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
+                          <span>Required</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
+                          <span>Weighted</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <span class="h-0.5 w-4 bg-stone-700"></span>
+                          <span>Deal count</span>
+                        </div>
+                      </div>
+                      <span class="text-stone-500">38 open opportunities across all stages</span>
+                    </div>
+                    <svg viewBox="0 0 700 184" class="h-[184px] w-full">
+                      <g stroke="#e7e5e4" stroke-width="1">
+                        <line x1="52" y1="32" x2="676" y2="32"></line>
+                        <line x1="52" y1="68" x2="676" y2="68"></line>
+                        <line x1="52" y1="104" x2="676" y2="104"></line>
+                        <line x1="52" y1="140" x2="676" y2="140"></line>
+                      </g>
+                      <g stroke="#0f172a" stroke-width="1.5" stroke-dasharray="5 5">
+                        <line x1="52" y1="56" x2="676" y2="56"></line>
+                      </g>
+                      <g fill="#a8a29e" font-size="11">
+                        <text x="8" y="144">$0</text>
+                        <text x="4" y="108">$500K</text>
+                        <text x="0" y="72">$1.0M</text>
+                        <text x="0" y="36">$1.5M</text>
+                        <text x="582" y="50" fill="#57534e">safety line</text>
+                      </g>
+                      <g fill="#cbd5e1">
+                        <rect x="92" y="80" width="56" height="60" rx="10"></rect>
+                        <rect x="208" y="62" width="56" height="78" rx="10"></rect>
+                        <rect x="324" y="54" width="56" height="86" rx="10"></rect>
+                        <rect x="440" y="34" width="56" height="106" rx="10"></rect>
+                        <rect x="556" y="88" width="56" height="52" rx="10"></rect>
+                      </g>
+                      <g fill="#38bdf8">
+                        <rect x="92" y="96" width="56" height="44" rx="10"></rect>
+                        <rect x="208" y="78" width="56" height="62" rx="10"></rect>
+                        <rect x="324" y="66" width="56" height="74" rx="10"></rect>
+                        <rect x="440" y="48" width="56" height="92" rx="10"></rect>
+                        <rect x="556" y="98" width="56" height="42" rx="10"></rect>
+                      </g>
+                      <g fill="none" stroke="#44403c" stroke-width="2.5">
+                        <path d="M120 74 C160 68, 196 58, 236 60 S310 70, 352 64 S426 42, 468 46 S542 84, 584 82"></path>
+                      </g>
+                      <g fill="#44403c">
+                        <circle cx="120" cy="74" r="3.5"></circle>
+                        <circle cx="236" cy="60" r="3.5"></circle>
+                        <circle cx="352" cy="64" r="3.5"></circle>
+                        <circle cx="468" cy="46" r="3.5"></circle>
+                        <circle cx="584" cy="82" r="3.5"></circle>
+                      </g>
+                      <g fill="#44403c" font-size="10" text-anchor="middle">
+                        <text x="120" y="66">8</text>
+                        <text x="236" y="52">11</text>
+                        <text x="352" y="56">13</text>
+                        <text x="468" y="38">7</text>
+                        <text x="584" y="74">6</text>
+                      </g>
+                      <g fill="#57534e" font-size="11" text-anchor="middle">
+                        <text x="120" y="166">Discovery</text>
+                        <text x="236" y="166">Qualified</text>
+                        <text x="352" y="166">Solution</text>
+                        <text x="468" y="166">Commit</text>
+                        <text x="584" y="166">Renewal</text>
+                      </g>
+                    </svg>
+                  </div>
+
+                  <div class="grid gap-3">
+                    <div class="grid gap-2 rounded-[10px] border border-stone-200 p-3">
+                      <div class="flex items-center justify-between text-[13px]">
+                        <div>
+                          <p class="font-medium text-stone-900">Discovery</p>
+                          <p class="text-stone-500">8 deals · $620K weighted</p>
+                        </div>
+                        <span class="text-stone-500">1.4x coverage</span>
+                      </div>
+                      <div class="h-2 rounded-full bg-stone-200"><div class="h-2 w-[46%] rounded-full bg-sky-300"></div></div>
+                    </div>
+
+                    <div class="grid gap-2 rounded-[10px] border border-stone-200 p-3">
+                      <div class="flex items-center justify-between text-[13px]">
+                        <div>
+                          <p class="font-medium text-stone-900">Qualified / Evaluation</p>
+                          <p class="text-stone-500">11 deals · $1.08M weighted</p>
+                        </div>
+                        <span class="text-stone-500">2.3x coverage</span>
+                      </div>
+                      <div class="h-2 rounded-full bg-stone-200"><div class="h-2 w-[71%] rounded-full bg-sky-400"></div></div>
+                    </div>
+
+                    <div class="grid gap-2 rounded-[10px] border border-stone-200 p-3">
+                      <div class="flex items-center justify-between text-[13px]">
+                        <div>
+                          <p class="font-medium text-stone-900">Proposal / Commit</p>
+                          <p class="text-stone-500">13 deals · $1.94M weighted</p>
+                        </div>
+                        <span class="text-stone-500">3.6x coverage</span>
+                      </div>
+                      <div class="h-2 rounded-full bg-stone-200"><div class="h-2 w-[88%] rounded-full bg-sky-500"></div></div>
+                    </div>
+
+                    <div class="grid gap-3 rounded-[10px] border border-stone-200 p-3">
+                      <div class="flex items-center justify-between text-[13px]">
+                        <div>
+                          <p class="font-medium text-stone-900">Renewals</p>
+                          <p class="text-stone-500">6 accounts due this quarter</p>
+                        </div>
+                        <span class="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-800">$410K at risk</span>
+                      </div>
+                      <div class="grid grid-cols-3 gap-2 text-[12px]">
+                        <div class="rounded-[8px] bg-stone-50 px-2.5 py-2">
+                          <p class="uppercase tracking-[0.12em] text-stone-400">Sponsor gaps</p>
+                          <p class="mt-1 text-[15px] font-medium text-stone-900">2</p>
+                        </div>
+                        <div class="rounded-[8px] bg-stone-50 px-2.5 py-2">
+                          <p class="uppercase tracking-[0.12em] text-stone-400">Owner plans</p>
+                          <p class="mt-1 text-[15px] font-medium text-stone-900">4/6</p>
+                        </div>
+                        <div class="rounded-[8px] bg-stone-50 px-2.5 py-2">
+                          <p class="uppercase tracking-[0.12em] text-stone-400">Close in 14d</p>
+                          <p class="mt-1 text-[15px] font-medium text-stone-900">3</p>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="mb-1 flex items-center justify-between text-[12px] text-stone-500">
+                          <span>Renewals with clear owner plan</span>
+                          <span>58%</span>
+                        </div>
+                        <div class="h-2 rounded-full bg-stone-200"><div class="h-2 w-[58%] rounded-full bg-amber-300"></div></div>
+                      </div>
+                    </div>
+
+                    <div class="grid gap-3 rounded-[10px] border border-stone-200 bg-stone-50/60 p-3 lg:grid-cols-2">
+                      <div>
+                        <p class="text-[12px] uppercase tracking-[0.12em] text-stone-400">Coverage read</p>
+                        <div class="mt-3 grid gap-2 text-[13px] text-stone-700">
+                          <div class="flex items-start gap-2">
+                            <span class="mt-1 h-1.5 w-1.5 rounded-full bg-sky-500"></span>
+                            <span>Proposal and commit stages carry most of the quarter, with <span class="font-medium text-stone-900">$1.94M</span> weighted and the strongest stage concentration.</span>
+                          </div>
+                          <div class="flex items-start gap-2">
+                            <span class="mt-1 h-1.5 w-1.5 rounded-full bg-stone-400"></span>
+                            <span>Discovery remains below the long-range build target, even though qualified volume is healthy.</span>
+                          </div>
+                          <div class="flex items-start gap-2">
+                            <span class="mt-1 h-1.5 w-1.5 rounded-full bg-amber-400"></span>
+                            <span>Renewals need cleaner owner plans before they can be treated as protected ARR.</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <p class="text-[12px] uppercase tracking-[0.12em] text-stone-400">Pressure points</p>
+                        <div class="mt-3 grid gap-2 text-[13px]">
+                          <div class="flex items-start justify-between gap-3 rounded-[8px] bg-white px-3 py-2">
+                            <span class="text-stone-700">Commit deals without next step</span>
+                            <span class="text-amber-700">4</span>
+                          </div>
+                          <div class="flex items-start justify-between gap-3 rounded-[8px] bg-white px-3 py-2">
+                            <span class="text-stone-700">Late-stage deals slipped twice</span>
+                            <span class="text-sky-700">3</span>
+                          </div>
+                          <div class="flex items-start justify-between gap-3 rounded-[8px] bg-white px-3 py-2">
+                            <span class="text-stone-700">Renewals missing sponsor</span>
+                            <span class="text-rose-700">2</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="h-full">
+                <div class="flex h-full flex-col overflow-hidden rounded-xl border border-stone-200 bg-white shadow-[0_1px_2px_rgba(28,25,23,0.025),0_8px_20px_rgba(28,25,23,0.04)]">
+                  <div class="border-b border-stone-200 px-4 py-4">
+                    <h4 class="text-[15px] font-medium tracking-[-0.02em] text-stone-900">Forecast confidence</h4>
+                    <p class="mt-1 text-[13px] text-stone-600">Where the number stands and what is reducing confidence in the current call.</p>
+                  </div>
+                  <div class="flex h-full flex-col gap-4 px-4 py-4">
+                    <div class="grid grid-cols-2 gap-3">
+                      <div class="rounded-[10px] border border-stone-200 p-3">
+                        <p class="text-[10px] uppercase tracking-[0.14em] text-stone-400">Commit</p>
+                        <p class="mt-2 text-[19px] font-medium tracking-[-0.025em] text-stone-900">$1.34M</p>
+                        <p class="mt-1 text-[12px] text-stone-500">76% of target</p>
+                      </div>
+                      <div class="rounded-[10px] border border-stone-200 p-3">
+                        <p class="text-[10px] uppercase tracking-[0.14em] text-stone-400">Best case</p>
+                        <p class="mt-2 text-[19px] font-medium tracking-[-0.025em] text-stone-900">$2.08M</p>
+                        <p class="mt-1 text-[12px] text-stone-500">Needs clean late-stage close</p>
+                      </div>
+                    </div>
+
+                    <div class="rounded-[10px] border border-stone-200 p-3">
+                      <div class="mb-3 flex items-center justify-between">
+                        <p class="text-[12px] uppercase tracking-[0.12em] text-stone-400">Call quality</p>
+                        <span class="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-800">Moderate risk</span>
+                      </div>
+                      <div class="grid gap-3 text-[13px] text-stone-600">
+                        <div>
+                          <div class="mb-1 flex justify-between"><span>Commit with next step logged</span><span>71%</span></div>
+                          <div class="h-2 rounded-full bg-stone-200"><div class="h-2 w-[71%] rounded-full bg-sky-500"></div></div>
+                        </div>
+                        <div>
+                          <div class="mb-1 flex justify-between"><span>Commit with exec sponsor</span><span>64%</span></div>
+                          <div class="h-2 rounded-full bg-stone-200"><div class="h-2 w-[64%] rounded-full bg-sky-400"></div></div>
+                        </div>
+                        <div>
+                          <div class="mb-1 flex justify-between"><span>Renewals with clear owner plan</span><span>58%</span></div>
+                          <div class="h-2 rounded-full bg-stone-200"><div class="h-2 w-[58%] rounded-full bg-amber-300"></div></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="rounded-[10px] border border-stone-200 p-3">
+                      <p class="text-[12px] uppercase tracking-[0.12em] text-stone-400">Blockers this week</p>
+                      <div class="mt-3 grid gap-2 text-[13px]">
+                        <div class="flex items-start justify-between gap-3">
+                          <span class="text-stone-700">No next step on commit-stage deals</span>
+                          <span class="text-amber-700">4</span>
+                        </div>
+                        <div class="flex items-start justify-between gap-3">
+                          <span class="text-stone-700">Renewals missing sponsor confirmation</span>
+                          <span class="text-rose-700">2</span>
+                        </div>
+                        <div class="flex items-start justify-between gap-3">
+                          <span class="text-stone-700">Late-stage deal slipped twice</span>
+                          <span class="text-sky-700">3</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="rounded-[10px] border border-stone-200 p-3">
+                      <p class="text-[12px] uppercase tracking-[0.12em] text-stone-400">What changes the call</p>
+                      <div class="mt-3 grid gap-3 text-[13px]">
+                        <div class="rounded-[8px] bg-stone-50 px-3 py-2.5">
+                          <div class="flex items-start justify-between gap-3">
+                            <div>
+                              <p class="font-medium text-stone-900">Atlas Commerce</p>
+                              <p class="mt-0.5 text-stone-600">Security follow-up would keep the expansion in commit.</p>
+                            </div>
+                            <span class="whitespace-nowrap text-sky-700">+$184K</span>
+                          </div>
+                        </div>
+                        <div class="rounded-[8px] bg-stone-50 px-3 py-2.5">
+                          <div class="flex items-start justify-between gap-3">
+                            <div>
+                              <p class="font-medium text-stone-900">Northforge Logistics</p>
+                              <p class="mt-0.5 text-stone-600">Sponsor confirmation protects the renewal from slipping.</p>
+                            </div>
+                            <span class="whitespace-nowrap text-rose-700">$318K ARR</span>
+                          </div>
+                        </div>
+                        <div class="rounded-[8px] bg-stone-50 px-3 py-2.5">
+                          <div class="flex items-start justify-between gap-3">
+                            <div>
+                              <p class="font-medium text-stone-900">Harbor Health</p>
+                              <p class="mt-0.5 text-stone-600">Executive sponsor alignment would improve commit confidence.</p>
+                            </div>
+                            <span class="whitespace-nowrap text-amber-700">+$126K</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <section class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-[0_1px_2px_rgba(28,25,23,0.025),0_8px_20px_rgba(28,25,23,0.04)]">
+              <div class="border-b border-stone-200 px-4 py-4">
+                <h4 class="text-[15px] font-medium tracking-[-0.02em] text-stone-900">Forecast risks</h4>
+                <p class="mt-1 text-[13px] text-stone-600">These deals or renewals need a clear next move before the weekly revenue review closes.</p>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="min-w-full border-collapse">
+                  <thead class="bg-stone-50">
+                    <tr>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Account / deal</th>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Owner</th>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Stage</th>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Value / ARR</th>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Coverage issue</th>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Next step</th>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Last touch</th>
+                      <th class="border-b border-stone-200 px-4 py-3 text-left text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400">Risk</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="px-4 py-4">
+                        <div class="grid gap-1">
+                          <strong class="text-[14px] font-medium text-stone-900">Atlas Commerce · Expansion</strong>
+                          <p class="m-0 text-[13px] leading-[1.4] text-stone-600">Operations expansion is in commercial review with no logged mutual action plan.</p>
+                        </div>
+                      </td>
+                      <td class="px-4 py-4 text-[14px] text-stone-600">Lena Morris</td>
+                      <td class="px-4 py-4 text-[14px] text-stone-600">Commit</td>
+                      <td class="px-4 py-4 text-[14px] text-stone-600">$184K</td>
+                      <td class="px-4 py-4 text-[14px] text-stone-600">No next step on commit deal</td>
+                      <td class="px-4 py-4 text-[14px] text-stone-600">Confirm security sign-off and buyer close plan</td>
+                      <td class="px-4 py-4 text-[14px] text-stone-600">Mar 24 · Demo reply</td>
+                      <td class="px-4 py-4"><span class="inline-flex h-6 items-center rounded-full border border-amber-200 bg-amber-50 px-2.5 text-[12px] font-medium text-amber-800">Commit risk</span></td>
+                    </tr>
+                    <tr>
+                      <td class="border-t border-stone-200 px-4 py-4">
+                        <div class="grid gap-1">
+                          <strong class="text-[14px] font-medium text-stone-900">Northforge Logistics · Renewal</strong>
+                          <p class="m-0 text-[13px] leading-[1.4] text-stone-600">Annual renewal is live, but executive sponsor confirmation is still missing.</p>
+                        </div>
+                      </td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Theo Barrett</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Renewal</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">$318K ARR</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Sponsor gap before procurement</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Schedule VP operations confirmation</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Mar 19 · Legal note</td>
+                      <td class="border-t border-stone-200 px-4 py-4"><span class="inline-flex h-6 items-center rounded-full border border-rose-200 bg-rose-50 px-2.5 text-[12px] font-medium text-rose-800">Renewal at risk</span></td>
+                    </tr>
+                    <tr>
+                      <td class="border-t border-stone-200 px-4 py-4">
+                        <div class="grid gap-1">
+                          <strong class="text-[14px] font-medium text-stone-900">Maison Retail Group · Upsell</strong>
+                          <p class="m-0 text-[13px] leading-[1.4] text-stone-600">Add-on package is in negotiation and has slipped twice without updated close guidance.</p>
+                        </div>
+                      </td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Avery Kim</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Proposal</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">$74K</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Repeated slip without reset</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Send revised pricing and reset close date</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Mar 22 · CFO sync</td>
+                      <td class="border-t border-stone-200 px-4 py-4"><span class="inline-flex h-6 items-center rounded-full border border-sky-200 bg-sky-50 px-2.5 text-[12px] font-medium text-sky-800">Needs re-forecast</span></td>
+                    </tr>
+                    <tr>
+                      <td class="border-t border-stone-200 px-4 py-4">
+                        <div class="grid gap-1">
+                          <strong class="text-[14px] font-medium text-stone-900">Harbor Health · Expansion</strong>
+                          <p class="m-0 text-[13px] leading-[1.4] text-stone-600">Commercial terms are ready, but the deal lacks an executive sponsor on the customer side.</p>
+                        </div>
+                      </td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Mina Patel</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Commit</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">$126K</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">No exec sponsor on live commit</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Confirm VP finance sponsor and signature path</td>
+                      <td class="border-t border-stone-200 px-4 py-4 text-[14px] text-stone-600">Mar 26 · Pricing note</td>
+                      <td class="border-t border-stone-200 px-4 py-4"><span class="inline-flex h-6 items-center rounded-full border border-amber-200 bg-amber-50 px-2.5 text-[12px] font-medium text-amber-800">Sponsor missing</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
